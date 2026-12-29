@@ -1,6 +1,6 @@
 # SergioZ3R0
 
-Portfolio landing page for [SergioZ3R0](https://github.com/SergioZ3R0) live at [scszero.com](https://scszero.com/), showcasing open-source HPC and productivity tools:
+Portfolio landing page for [SergioZ3R0](https://github.com/SergioZ3R0) live at [www.scszero.com](https://www.scszero.com/), showcasing open-source HPC and productivity tools:
 
 - **[nvprobe](https://github.com/SergioZ3R0/nvprobe)** | **[webpage](https://nvprobe.scszero.com/)** - Lightweight NVIDIA GPU benchmarking & profiling CLI
 - **[srest](https://github.com/SergioZ3R0/srest)** | **[webpage](https://srest.scszero.com/)** - Terminal user interface for the Slurm REST API
