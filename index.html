@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SergioZ3R0 | HPC Software Portfolio</title>
-    <meta name="description" content="Portfolio of SergioZ3R0, developer of nvprobe, srest and one9s. Open-source HPC tools for GPU benchmarking, Slurm and OpenNebula cluster management.">
-    <meta name="keywords" content="SergioZ3R0, nvprobe, srest, one9s, HPC, GPU benchmarking, Slurm, NVIDIA, CUDA, OpenNebula, open source, high performance computing, cluster management, GPU profiling, Slurm REST API, TUI, terminal user interface, Warewulf, Ansible, Linux, HPCG, HPL, MLPerf, CuPy, Python, Go, Bubble Tea, virtualization, cloud">
+    <meta name="description" content="Portfolio of SergioZ3R0, developer of nvprobe, srest, one9s and pageport. Open-source tools for GPU benchmarking, Slurm and OpenNebula cluster management, and Markdown notes in Google Drive.">
+    <meta name="keywords" content="SergioZ3R0, nvprobe, srest, one9s, pageport, HPC, GPU benchmarking, Slurm, NVIDIA, CUDA, OpenNebula, open source, high performance computing, cluster management, GPU profiling, Slurm REST API, TUI, terminal user interface, Warewulf, Ansible, Linux, HPCG, HPL, MLPerf, CuPy, Python, Go, Kotlin, Bubble Tea, Compose Multiplatform, Markdown, Google Drive, notes, virtualization, cloud">
 
-    <meta property="og:title" content="SergioZ3R0 | HPC Software Portfolio">
-    <meta property="og:description" content="nvprobe, srest and one9s. Open-source HPC tools for GPU benchmarking and Slurm cluster management.">
+    <meta property="og:title" content="SergioZ3R0 | HPC &amp; Open Source Software Portfolio">
+    <meta property="og:description" content="nvprobe, srest, one9s and pageport. Open-source tools for GPU benchmarking, cluster management and Markdown notes in Google Drive.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SergioZ3R0">
 
@@ -24,13 +24,14 @@
         "name": "SergioZ3R0",
         "url": "https://www.scszero.com/",
         "jobTitle": "HPC Systems Engineer",
-        "description": "Developer of nvprobe, srest and one9s. Open-source HPC tools for GPU benchmarking, Slurm and OpenNebula cluster management.",
-        "knowsAbout": ["HPC", "NVIDIA CUDA", "GPU Benchmarking", "Slurm", "OpenNebula", "Linux", "Python", "Go", "Warewulf", "Ansible"],
+        "description": "Developer of nvprobe, srest, one9s and pageport. Open-source tools for GPU benchmarking, cluster management and Markdown notes in Google Drive.",
+        "knowsAbout": ["HPC", "NVIDIA CUDA", "GPU Benchmarking", "Slurm", "OpenNebula", "Linux", "Python", "Go", "Kotlin", "Android", "Compose Multiplatform", "Markdown", "Google Drive", "Warewulf", "Ansible"],
         "sameAs": [
             "https://github.com/SergioZ3R0",
             "https://nvprobe.scszero.com/",
             "https://srest.scszero.com/",
-            "https://one9s.scszero.com/"
+            "https://one9s.scszero.com/",
+            "https://pageport.scszero.com/"
         ]
     }
     </script>
@@ -106,7 +107,6 @@
             grid-template-columns: 1fr 1fr;
             gap: 24px;
         }
-        .project-bottom { grid-column: 1 / -1; max-width: 480px; justify-self: center; width: 100%; }
         .project {
             background: var(--surface);
             border: 1px solid var(--border);
@@ -121,12 +121,14 @@
         .project-nvprobe:hover { border-color: #39FF88; }
         .project-srest:hover { border-color: #EFB72B; }
         .project-one9s:hover { border-color: #2E86C1; }
+        .project-pageport:hover { border-color: #F28C28; }
         .project-header { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
         .project-header img { width: 56px; height: 56px; }
         .project h3 { font-size: 1.3rem; font-family: var(--font-mono); }
         .project-nvprobe h3 { color: #39FF88; }
         .project-srest h3 { color: #EFB72B; }
         .project-one9s h3 { color: #2E86C1; }
+        .project-pageport h3 { color: #F28C28; }
         .project p { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
         .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
         .tag {
@@ -140,6 +142,7 @@
         .project-nvprobe .tag { background: rgba(57,255,136,0.12); color: #39FF88; }
         .project-srest .tag { background: rgba(239,183,43,0.12); color: #EFB72B; }
         .project-one9s .tag { background: rgba(46,134,193,0.12); color: #2E86C1; }
+        .project-pageport .tag { background: rgba(242,140,40,0.12); color: #F28C28; }
 
         .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
         .feature {
@@ -191,7 +194,6 @@
             header h1 { font-size: 2.4rem; }
             header p { font-size: 1rem; }
             .projects { grid-template-columns: 1fr; }
-            .project-bottom { grid-column: 1; max-width: 100%; }
             .features { grid-template-columns: 1fr; }
         }
     </style>
@@ -211,8 +213,8 @@
         <header role="banner">
             <h1>Sergio<span>Z3R0</span></h1>
             <p>
-                HPC software developer. Building open-source tools for GPU benchmarking,
-                Slurm and OpenNebula cluster management.
+                HPC and software developer. Building open-source tools for GPU benchmarking,
+                cluster management and plain-text note-taking.
             </p>
             <a href="#projects" class="btn btn-primary">View Projects</a>
             <a href="https://github.com/SergioZ3R0" class="btn btn-outline">GitHub</a>
@@ -280,7 +282,7 @@
                             <span class="tag">TUI</span>
                         </div>
                     </a>
-                    <a href="https://one9s.scszero.com/" class="project project-one9s project-bottom" aria-label="one9s">
+                    <a href="https://one9s.scszero.com/" class="project project-one9s" aria-label="one9s">
                         <div class="project-header">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="56" height="56">
                                 <defs>
@@ -305,6 +307,31 @@
                             <span class="tag">TUI</span>
                         </div>
                     </a>
+                    <a href="https://pageport.scszero.com/" class="project project-pageport" aria-label="pageport">
+                        <div class="project-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="56" height="56">
+                                <defs>
+                                    <linearGradient id="pageportGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#0D5E80"/>
+                                        <stop offset="100%" stop-color="#0B4F6C"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="256" height="256" rx="56" fill="url(#pageportGrad)"/>
+                                <rect x="68" y="44" width="118" height="168" rx="22" fill="#FFF8EC"/>
+                                <path d="M100 96h54M100 132h60M100 168h36" stroke="#0B4F6C" stroke-width="14" stroke-linecap="round"/>
+                                <circle cx="176" cy="170" r="38" fill="#F28C28"/>
+                                <path d="M202 154l-44 17 16 10 6 18z" fill="#fff"/>
+                            </svg>
+                            <h3>pageport</h3>
+                        </div>
+                        <p>Plain-text Markdown notes in your own Google Drive. Android, Windows, Linux and macOS apps with folders, task board, profiles, local docs folder and an MCP server for AI agents.</p>
+                        <div class="project-tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Compose</span>
+                            <span class="tag">Google Drive</span>
+                            <span class="tag">Markdown</span>
+                        </div>
+                    </a>
                 </div>
             </section>
 
@@ -319,7 +346,7 @@
                     <article class="feature">
                         <div class="icon" role="img" aria-label="code icon">⚡</div>
                         <h3>Languages</h3>
-                        <p>Python, Go, Bash, CUDA C. Building CLI tools and TUIs for cluster environments.</p>
+                        <p>Python, Go, Kotlin, Bash, CUDA C. Building CLI tools, TUIs and cross-platform apps.</p>
                     </article>
                     <article class="feature">
                         <div class="icon" role="img" aria-label="cluster icon">🔗</div>
@@ -347,6 +374,10 @@
                     <a href="https://one9s.scszero.com/" style="border-color: rgba(46,134,193,0.2);">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" style="width:20px; height:20px;"><defs><linearGradient id="one9sC" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00adef"/><stop offset="100%" stop-color="#006699"/></linearGradient></defs><circle cx="75" cy="140" r="35" fill="url(#one9sC)"/><circle cx="128" cy="105" r="55" fill="url(#one9sC)"/><circle cx="181" cy="135" r="40" fill="url(#one9sC)"/><rect x="75" y="110" width="106" height="65" fill="url(#one9sC)"/></svg>
                         one9s
+                    </a>
+                    <a href="https://pageport.scszero.com/" style="border-color: rgba(242,140,40,0.2);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" style="width:20px; height:20px;"><defs><linearGradient id="pageportC" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0D5E80"/><stop offset="100%" stop-color="#0B4F6C"/></linearGradient></defs><rect width="256" height="256" rx="56" fill="url(#pageportC)"/><rect x="68" y="44" width="118" height="168" rx="22" fill="#FFF8EC"/><circle cx="176" cy="170" r="38" fill="#F28C28"/></svg>
+                        pageport
                     </a>
                 </div>
             </section>
